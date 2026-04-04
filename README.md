@@ -363,19 +363,7 @@ Output:            libft.a
 
 ---
 
-## 🏆 Conclusion
-
-**Libft** is the cornerstone of the **42 School** curriculum.
-
-It transforms you from:
-
-* someone who *uses* C
-  ➡️ into someone who *understands* C internally
-
-Everything you build afterward depends on this foundation.
+## 👤 Author
+Developed by aaissa as part of the 42 School curriculum.
 
 ---
-
-
-* simplify this into a **short README (for GitHub recruiters)**
-* or turn it into a **perfect oral defense explanation (for 42 evaluation)**
